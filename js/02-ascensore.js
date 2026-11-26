@@ -4,7 +4,7 @@
 /*
   STEPS
   1 - Chedi a che piano l'utente vuole andare.
-  2 - ampa in console un piano per riga, dal piano terra:
+  2 - stampa in console un piano per riga, dal piano terra:
   `Piano 0`, `Piano 1`… fino al piano scelto.
   3 - Poi mostra con `alert` `Sei arrivato al piano 3`
   4 - ve un numero, o scrive un numero negativo,
@@ -15,8 +15,15 @@
 
 
 // # Fase di raccolta dati
-
-
+const pianoScelto = parseInt(prompt("A che piano vuoi andare?"));
+if (isNaN(pianoScelto) || pianoScelto < 0) {
+  alert("Piano non valido");
+} else {
+  for (let i = 0; i <= pianoScelto; i++) {
+    console.log("Piano " + i)
+  }
+  alert("Sei arrivato al piano " + pianoScelto);
+}
 // # Fase di elaborazione
 
 
